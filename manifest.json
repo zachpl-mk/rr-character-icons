@@ -1,0 +1,1210 @@
+{
+  "pack_version": "6.13.4",
+  "skins": [
+    {
+      "character": "bds",
+      "slot": 1,
+      "name": "Baby Daisy (Touring)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TailsCraft"
+    },
+    {
+      "character": "bds",
+      "slot": 2,
+      "name": "Rocky Wrench",
+      "source": "Character/Portrait/bds-2-css.tpl",
+      "image": "icons/bds-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "209bb0bba13a8f88dc9830350d801d3ec3132495b3cfb1051c2387f50dd4a2be",
+      "pack_author_credit": "Porko, UltraWario"
+    },
+    {
+      "character": "bds",
+      "slot": 3,
+      "name": "Connie",
+      "source": "Character/Portrait/bds-3-css.tpl",
+      "image": "icons/bds-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c651694f3c7e91c1165d2f6c9509f53a88b5aa2e82f1a58611f529c39d947629",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "bds",
+      "slot": 4,
+      "name": "Talking Flower",
+      "source": "Character/Portrait/bds-4-css.tpl",
+      "image": "icons/bds-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b51b3ba45616414859199383da37f8ea0926689c7ae8017a15e1b6c43be8083d",
+      "pack_author_credit": "McKraken"
+    },
+    {
+      "character": "bds",
+      "slot": 5,
+      "name": "Baby Daisy (Raincoat)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Poobah"
+    },
+    {
+      "character": "bk",
+      "slot": 1,
+      "name": "Dry Bowser (Dark)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Kracken, Xeno"
+    },
+    {
+      "character": "bk",
+      "slot": 2,
+      "name": "Lubba",
+      "source": "Character/Portrait/bk-2-css.tpl",
+      "image": "icons/bk-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "421e5d14bb1fd73367dcf306f529b6a5df82c0fce376f050395f8051126ab631",
+      "pack_author_credit": "Ricoxemani, Cillow that Willow"
+    },
+    {
+      "character": "bk",
+      "slot": 3,
+      "name": "Petey Piranha",
+      "source": "Character/Portrait/bk-3-css.tpl",
+      "image": "icons/bk-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "420ebffb41ca8f214933f064299559f153add4e842c4f50134830189bfa1ff1c",
+      "pack_author_credit": "UltraWario, RedYoshiKart"
+    },
+    {
+      "character": "bk",
+      "slot": 4,
+      "name": "Plessie",
+      "source": "Character/Portrait/bk-4-css.tpl",
+      "image": "icons/bk-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9dc20056992a1a1eeb26e29f61cfc4a2203847c4dca4641e12a86382bb46e5df",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "blg",
+      "slot": 1,
+      "name": "Baby Waluigi",
+      "source": "Character/Portrait/blg-1-css.tpl",
+      "image": "icons/blg-1.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0d9f85be2cbaa7193daa4a35533ca38ebdfc05ab1fb866578e039a40749d6f9b",
+      "pack_author_credit": "Cillow that Willow"
+    },
+    {
+      "character": "blg",
+      "slot": 2,
+      "name": "Professor E. Gadd",
+      "source": "Character/Portrait/blg-2-css.tpl",
+      "image": "icons/blg-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5c90fb46dd3c49bfbec4a429eec5264b7a7e7dc8822d89908b8761904187d174",
+      "pack_author_credit": "Porko, UltraWario"
+    },
+    {
+      "character": "blg",
+      "slot": 3,
+      "name": "Spike",
+      "source": "Character/Portrait/blg-3-css.tpl",
+      "image": "icons/blg-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "015601f3dfdc5126b65dfc802e98b673c7099cf1a5407b22ea7628c7d61b99a8",
+      "pack_author_credit": "Cillow that Willow"
+    },
+    {
+      "character": "blg",
+      "slot": 4,
+      "name": "Fuzzy",
+      "source": "Character/Portrait/blg-4-css.tpl",
+      "image": "icons/blg-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "06f6521d2b5efa8dc38fe14d685c72bc3a38c21387e89b9a3463b2a270fdfee9",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "blg",
+      "slot": 5,
+      "name": "Virus Trio",
+      "source": "Character/Portrait/blg-5-css.tpl",
+      "image": "icons/blg-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "887cabc2a4ff73f4ad698cf7b016ba50e7bbc26b9b1e2d8f38f5b02ca3016cf1",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "bmr",
+      "slot": 1,
+      "name": "Baby Wario",
+      "source": "Character/Portrait/bmr-1-css.tpl",
+      "image": "icons/bmr-1.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "fef8e59e746584f09de688aa6b0923a3ac4356a1dfbe1176ebe6bc3df3d25177",
+      "pack_author_credit": "delinquenst"
+    },
+    {
+      "character": "bmr",
+      "slot": 2,
+      "name": "Baby Mario (Koala)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "ordartz"
+    },
+    {
+      "character": "bmr",
+      "slot": 3,
+      "name": "Coin Coffer",
+      "source": "Character/Portrait/bmr-3-css.tpl",
+      "image": "icons/bmr-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "bbb9fb01b5fce01406e7b8f9991d2b6b4bd2bc517dc558941160015daecae449",
+      "pack_author_credit": "GioMacGrillin"
+    },
+    {
+      "character": "bmr",
+      "slot": 4,
+      "name": "Shy Guy",
+      "source": "Character/Portrait/bmr-4-css.tpl",
+      "image": "icons/bmr-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "ac0a2f95198d3338a17fbdca44f85259bfe946b59b6916f29248f57d82cab6f5",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "bmr",
+      "slot": 5,
+      "name": "Paper Mario",
+      "source": "Character/Portrait/bmr-5-css.tpl",
+      "image": "icons/bmr-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0e2dd187e0059db6d056610ea183cfb333dc73f62fb5e29f7794f7cab38eed87",
+      "pack_author_credit": "dutchmvp26"
+    },
+    {
+      "character": "bmr",
+      "slot": 6,
+      "name": "Cheep Cheep",
+      "source": "Character/Portrait/bmr-6-css.tpl",
+      "image": "icons/bmr-6.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0bbcdb494d679268e33a98a83545b5fc3483d5e6f26ed94e2ff9faf09c31b270",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "bpc",
+      "slot": 1,
+      "name": "Baby Peach (Cherub)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "bpc",
+      "slot": 2,
+      "name": "Pikachu",
+      "source": "Character/Portrait/bpc-2-css.tpl",
+      "image": "icons/bpc-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7814920c06bb0b33ffef00989d405f2ec3d9c7075725bb46297b8b8a82881ee2",
+      "pack_author_credit": "ALE XD"
+    },
+    {
+      "character": "bpc",
+      "slot": 3,
+      "name": "Lemmy",
+      "source": "Character/Portrait/bpc-3-css.tpl",
+      "image": "icons/bpc-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "3d06e4d4d84424436abb486af2a22192d767213619daf9efed5315098814cc78",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "bpc",
+      "slot": 4,
+      "name": "Kirby",
+      "source": "Character/Portrait/bpc-4-css.tpl",
+      "image": "icons/bpc-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "66e368b95ba1a5ff509485add56f6b9502df40b68137b83538b517d74512fa79",
+      "pack_author_credit": "Monxy"
+    },
+    {
+      "character": "ca",
+      "slot": 1,
+      "name": "Birdo (White)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "FunkyRacer"
+    },
+    {
+      "character": "ca",
+      "slot": 2,
+      "name": "Mega Man",
+      "source": "Character/Portrait/ca-2-css.tpl",
+      "image": "icons/ca-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "a3c3e6f729119335f4d57b5dc39b3617a81f17ef6c3e30404cc4bbb971e286fe",
+      "pack_author_credit": "DJ Lowgey"
+    },
+    {
+      "character": "ca",
+      "slot": 3,
+      "name": "Dolphin",
+      "source": "Character/Portrait/ca-3-css.tpl",
+      "image": "icons/ca-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b29ebca4c83b135ca46c970c6ddf943d01d2813636ec4dcc1add4759ad30c4a8",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "ca",
+      "slot": 4,
+      "name": "Shadow",
+      "source": "Character/Portrait/ca-4-css.tpl",
+      "image": "icons/ca-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "a00a8830b1a9ff48dea9a42a09a8638f39a8aa906453245df28ce4dc78b832a4",
+      "pack_author_credit": "ALE XD"
+    },
+    {
+      "character": "dd",
+      "slot": 1,
+      "name": "Diddy Kong (All-Star)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Cazzyboy360"
+    },
+    {
+      "character": "dd",
+      "slot": 2,
+      "name": "Dixie Kong",
+      "source": "Character/Portrait/dd-2-css.tpl",
+      "image": "icons/dd-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "ff824e920752f050f88d52e42d778ddd9e9bddcbd3716533c9ffb276fd8df63b",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "dd",
+      "slot": 3,
+      "name": "The Chimp",
+      "source": "Character/Portrait/dd-3-css.tpl",
+      "image": "icons/dd-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "a9cdcf3643fb9a6dc1de97d170ccba227772af18883f9ff899316462d2858dcb",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "dd",
+      "slot": 4,
+      "name": "Iggy",
+      "source": "Character/Portrait/dd-4-css.tpl",
+      "image": "icons/dd-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "74f16c0bd0e8da63c01f6ac9444778cecdb206da77b7626443a9fda91ea9888b",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "dd",
+      "slot": 5,
+      "name": "Fox McCloud",
+      "source": "Character/Portrait/dd-5-css.tpl",
+      "image": "icons/dd-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8230b0d1c37d8b7d41e15d5f08403881e912c366b611fbcc3de3af20cf7666f3",
+      "pack_author_credit": "StarWolff"
+    },
+    {
+      "character": "dk",
+      "slot": 1,
+      "name": "DK (Yeti)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Whipinsnapper"
+    },
+    {
+      "character": "dk",
+      "slot": 2,
+      "name": "DK (Gladiator)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "LTC 91"
+    },
+    {
+      "character": "dk",
+      "slot": 3,
+      "name": "Kritter",
+      "source": "Character/Portrait/dk-3-css.tpl",
+      "image": "icons/dk-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1dcbe8d301b49de5bd2eae03d0ec7a55721a7c100d0b71bbf6dc675d1ae2c80e",
+      "pack_author_credit": "Monxy"
+    },
+    {
+      "character": "dk",
+      "slot": 4,
+      "name": "Pokey",
+      "source": "Character/Portrait/dk-4-css.tpl",
+      "image": "icons/dk-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "30fb7a16c016c17a5d593ac2312f7741ed6400784ee1b02d307c44a8447f981e",
+      "pack_author_credit": "Cillow that Willow"
+    },
+    {
+      "character": "dk",
+      "slot": 5,
+      "name": "King K. Rool",
+      "source": "Character/Portrait/dk-5-css.tpl",
+      "image": "icons/dk-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "48be688685e2e2f0a2b503de86a86abb05e4bbb672b63d87c21731b9f86671bb",
+      "pack_author_credit": "ordartz, JTG"
+    },
+    {
+      "character": "dk",
+      "slot": 6,
+      "name": "Pianta",
+      "source": "Character/Portrait/dk-6-css.tpl",
+      "image": "icons/dk-6.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0a2869f87d6776942583e670e4d73b194d835dad5560dd34a7a97c66535c6e9a",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "ds",
+      "slot": 1,
+      "name": "Daisy (Black/Teal)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TheBeefBai"
+    },
+    {
+      "character": "ds",
+      "slot": 2,
+      "name": "Daisy (Farmer)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "ALE XD"
+    },
+    {
+      "character": "ds",
+      "slot": 3,
+      "name": "Daisy (Swimwear)",
+      "source": "Character/Map/ds-3.tpl",
+      "image": "icons/ds-3.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "cabf1b4625c4a13e444099aae239cc905ade300da6c8b86c08d2f4c9415bfdea",
+      "pack_author_credit": "Eydra"
+    },
+    {
+      "character": "ds",
+      "slot": 4,
+      "name": "Ludwig",
+      "source": "Character/Portrait/ds-4-css.tpl",
+      "image": "icons/ds-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7eef1f88130d9b685e43ad0df8baf476994a3635e3093b3daa906486d1c5767c",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "ds",
+      "slot": 5,
+      "name": "Bill Board",
+      "source": "Character/Portrait/ds-5-css.tpl",
+      "image": "icons/ds-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "33bf2366c1763a68adf134af897174b676764a3fdce8bc134c546bfa7b72b681",
+      "pack_author_credit": "Dylanmario"
+    },
+    {
+      "character": "ds",
+      "slot": 6,
+      "name": "Daisy (Yukata)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "GVRIMZ"
+    },
+    {
+      "character": "fk",
+      "slot": 1,
+      "name": "Zapple Kong",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "ZPL, MiningBoy"
+    },
+    {
+      "character": "fk",
+      "slot": 2,
+      "name": "Chain Chomp",
+      "source": "Character/Portrait/fk-2-css.tpl",
+      "image": "icons/fk-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "bc2d43bcaa66b776b5c57a5883e6f498e1a5be6e2d65fcc5d3057c129f7892a4",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "fk",
+      "slot": 3,
+      "name": "Funky Kong (Link)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "ordartz"
+    },
+    {
+      "character": "fk",
+      "slot": 4,
+      "name": "Funky Kong (Dripped Up)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Whipinsnapper"
+    },
+    {
+      "character": "fk",
+      "slot": 5,
+      "name": "R.O.B.",
+      "source": "Character/Portrait/fk-5-css.tpl",
+      "image": "icons/fk-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "e09a66bf6f1a05fdfa33ba7da7e445e3a0ca4c5346ab3b9a3790987c5a7d3558",
+      "pack_author_credit": "Chiller7"
+    },
+    {
+      "character": "fk",
+      "slot": 6,
+      "name": "Jaxi",
+      "source": "Character/Portrait/fk-6-css.tpl",
+      "image": "icons/fk-6.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "32ea29d6cd83bffe85a4931b93b9ad769dff2190bd6bcf8088f9fef55758c277",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "fk",
+      "slot": 7,
+      "name": "Donkey Kong Jr.",
+      "source": "Character/Portrait/fk-7-css.tpl",
+      "image": "icons/fk-7.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "fd301303c4273de760671bea3f1f9fee71028df8f04c8b8d7ab040cb1b3bdf9f",
+      "pack_author_credit": "Dylanmario"
+    },
+    {
+      "character": "jr",
+      "slot": 1,
+      "name": "Bowser Jr. (Pirate)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "jr",
+      "slot": 2,
+      "name": "Hammer Bro",
+      "source": "Character/Portrait/jr-2-css.tpl",
+      "image": "icons/jr-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b1705117bb38c8e1fd7e4ed949d2ab831447f984a14f0dd1aed40d784a91bd43",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "jr",
+      "slot": 3,
+      "name": "Kamek",
+      "source": "Character/Portrait/jr-3-css.tpl",
+      "image": "icons/jr-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7b125d4caa245a503bfb956495263dee9ed6fe8b03b59d4db408888ffbb844fd",
+      "pack_author_credit": "DJ Lowgey"
+    },
+    {
+      "character": "jr",
+      "slot": 4,
+      "name": "Bowser Jr. (Wonder)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "jr",
+      "slot": 5,
+      "name": "Nabbit",
+      "source": "Character/Portrait/jr-5-css.tpl",
+      "image": "icons/jr-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "fb0ab05e205602c8e4a06d2f7b4f835cc5e9d2cd65a87c0522e56d1ca74b4104",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "jr",
+      "slot": 6,
+      "name": "Ant Trooper",
+      "source": "Character/Portrait/jr-6-css.tpl",
+      "image": "icons/jr-6.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "72d47c580b2ebc3a6222e6c894fc8e7df953732e462ec6fd498c696cb3365a29",
+      "pack_author_credit": "Monxy"
+    },
+    {
+      "character": "ka",
+      "slot": 1,
+      "name": "Dry Bones (Dark)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "MiningBoy"
+    },
+    {
+      "character": "ka",
+      "slot": 2,
+      "name": "Dry Bones (Gold)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "LTC 91"
+    },
+    {
+      "character": "ka",
+      "slot": 3,
+      "name": "Goomba",
+      "source": "Character/Portrait/ka-3-css.tpl",
+      "image": "icons/ka-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "940ecf105c3c61a23c5ada31a4df16fe05fd5d3e67e4d0e754f3ae449a8cfe17",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "ka",
+      "slot": 4,
+      "name": "Peepa",
+      "source": "Character/Portrait/ka-4-css.tpl",
+      "image": "icons/ka-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b41b3327519b882d82230586b378a8302cc8cd5140e2259e5b7a1547bc73d63f",
+      "pack_author_credit": "GioMacGrillin"
+    },
+    {
+      "character": "kk",
+      "slot": 1,
+      "name": "Toadette (Summer)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Spectrense"
+    },
+    {
+      "character": "kk",
+      "slot": 2,
+      "name": "Toadette (Soft Server)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TailsCraft"
+    },
+    {
+      "character": "kk",
+      "slot": 3,
+      "name": "Blooper",
+      "source": "Character/Portrait/kk-3-css.tpl",
+      "image": "icons/kk-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "198cd85ee571d26d7e13c430ce6e2a7416ce9e4332c60eb3f3297152319d7ea1",
+      "pack_author_credit": "Porko"
+    },
+    {
+      "character": "kk",
+      "slot": 4,
+      "name": "Para-Biddybud",
+      "source": "Character/Portrait/kk-4-css.tpl",
+      "image": "icons/kk-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9124651d65b4a577fbb789289dd7ef064326f131919254cc3213b1da1ed27eeb",
+      "pack_author_credit": "EnmanuTM"
+    },
+    {
+      "character": "ko",
+      "slot": 1,
+      "name": "Captain Toad",
+      "source": "Character/Portrait/ko-1-css.tpl",
+      "image": "icons/ko-1.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c6f7a5cf1f29ce221a6724b7b3418344e20e1a3280b58efe271b39e8b6121bc1",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "ko",
+      "slot": 2,
+      "name": "Toad (Builder)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "ko",
+      "slot": 3,
+      "name": "Swoop",
+      "source": "Character/Portrait/ko-3-css.tpl",
+      "image": "icons/ko-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1ae37c092949215d6c97ae2e2e29414bbc6e569cea15faaad3363f29ed63c5a1",
+      "pack_author_credit": "Monxy"
+    },
+    {
+      "character": "ko",
+      "slot": 4,
+      "name": "Toadsworth",
+      "source": "Character/Portrait/ko-4-css.tpl",
+      "image": "icons/ko-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "51659b096463d12b033fed5fbec57597dfbbc5c4627da520783ca3e87b3be047",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "ko",
+      "slot": 5,
+      "name": "Tuxie",
+      "source": "Character/Portrait/ko-5-css.tpl",
+      "image": "icons/ko-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "47ee7cbb47f2a54017225d2ea22fa6a39315f5ff946980d67ebf22e8ee5cf16b",
+      "pack_author_credit": "ZoroCarlos"
+    },
+    {
+      "character": "ko",
+      "slot": 6,
+      "name": "Toad (Pit Crew)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "kp",
+      "slot": 1,
+      "name": "Dark Bowser",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "kp",
+      "slot": 2,
+      "name": "Bowser (Santa)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "kp",
+      "slot": 3,
+      "name": "Chargin' Chuck",
+      "source": "Character/Portrait/kp-3-css.tpl",
+      "image": "icons/kp-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b7ceff46bfb5b9893f230e6548c294f80de102067031c638fa51850f600750ce",
+      "pack_author_credit": "UltraWario, Porko"
+    },
+    {
+      "character": "kp",
+      "slot": 4,
+      "name": "Boom Boom",
+      "source": "Character/Portrait/kp-4-css.tpl",
+      "image": "icons/kp-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "21d7c83640111fecd77f1d58c00530a01b1c4ae4687970851bec365d7a79f88c",
+      "pack_author_credit": "Numerosity"
+    },
+    {
+      "character": "kp",
+      "slot": 5,
+      "name": "Bowser (Fury)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "kp",
+      "slot": 6,
+      "name": "Meowser",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "PlayersPurity"
+    },
+    {
+      "character": "kt",
+      "slot": 1,
+      "name": "King Boo (Dark Moon)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "kt",
+      "slot": 2,
+      "name": "Gooper Blooper",
+      "source": "Character/Portrait/kt-2-css.tpl",
+      "image": "icons/kt-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "ab35ea837c8d307dba8fe10d6dc3d29aa2b099555bba76285d22ccc5933e38b2",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "kt",
+      "slot": 3,
+      "name": "Goku",
+      "source": "Character/Portrait/kt-3-css.tpl",
+      "image": "icons/kt-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9e5c16895a8bb7cd5b9e0e0a336e606138fff4723501d5a6e26d76ca076060a2",
+      "pack_author_credit": "Chiller7"
+    },
+    {
+      "character": "kt",
+      "slot": 4,
+      "name": "King Boo (Aristocrat)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TailsCraft"
+    },
+    {
+      "character": "lg",
+      "slot": 1,
+      "name": "Luigi (Ice)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Xeno"
+    },
+    {
+      "character": "lg",
+      "slot": 2,
+      "name": "Luigi (Vacation)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "PlayersPurity"
+    },
+    {
+      "character": "lg",
+      "slot": 3,
+      "name": "Monty Mole",
+      "source": "Character/Portrait/lg-3-css.tpl",
+      "image": "icons/lg-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "09547a43f7a852204d5ce5fa88ac5d46ce89542e75d27b4af13ef47ec279e6ea",
+      "pack_author_credit": "JTG"
+    },
+    {
+      "character": "lg",
+      "slot": 4,
+      "name": "Sonic",
+      "source": "Character/Portrait/lg-4-css.tpl",
+      "image": "icons/lg-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "491a84311e272b13f3cff8cf7cf1a58f8f3b933bad9b88f0da4d4c5aa5cef0ec",
+      "pack_author_credit": "ALE XD"
+    },
+    {
+      "character": "lg",
+      "slot": 5,
+      "name": "Don-Chan",
+      "source": "Character/Portrait/lg-5-css.tpl",
+      "image": "icons/lg-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c2dff77159dbd823aa8487d66949b1ee688920da607c6cd624055b983c580f86",
+      "pack_author_credit": "Cillow that Willow"
+    },
+    {
+      "character": "mr",
+      "slot": 1,
+      "name": "Mario (Fire)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "LTC 91"
+    },
+    {
+      "character": "mr",
+      "slot": 2,
+      "name": "Mario (Builder)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "mr",
+      "slot": 3,
+      "name": "Snowman",
+      "source": "Character/Portrait/mr-3-css.tpl",
+      "image": "icons/mr-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "45b5a0b2320b0fc2adfa5b0e5f8c5b1d2dde8f41c2ff65d1068559b8d816d93c",
+      "pack_author_credit": "GioMacGrillin"
+    },
+    {
+      "character": "mr",
+      "slot": 4,
+      "name": "Mario (SM64)",
+      "source": "Character/Portrait/mr-4-css.tpl",
+      "image": "icons/mr-4.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "2979a46ebdc02aed5cdf7e2f7d78d49f5aab710d2d78c4e00763ad56547376c9",
+      "pack_author_credit": "DJ Lowgey"
+    },
+    {
+      "character": "mr",
+      "slot": 5,
+      "name": "Mario (SNES)",
+      "source": "Character/Portrait/mr-5-css.tpl",
+      "image": "icons/mr-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6290beecdab46d88f17f6b7d71be6fedf20f27f3c541ccedaa7a6d74aebcfa8b",
+      "pack_author_credit": "the_j_d0c, MiningBoy"
+    },
+    {
+      "character": "mr",
+      "slot": 6,
+      "name": "Mario (Happi)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "ALE XD"
+    },
+    {
+      "character": "nk",
+      "slot": 1,
+      "name": "Koopa Paratroopa",
+      "source": "Character/Portrait/nk-1-css.tpl",
+      "image": "icons/nk-1.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "ffec880d7f3bbf86dc02ee568c23f64734cb5fed9a69b88e1ef537325e259585",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "nk",
+      "slot": 2,
+      "name": "Lakitu",
+      "source": "Character/Portrait/nk-2-css.tpl",
+      "image": "icons/nk-2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "7d388866ba3718440c3205f4a45c4b47d733727b104941463629f0c58d8d3d47",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "nk",
+      "slot": 3,
+      "name": "Koopa (Freerunning)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "LTC 91"
+    },
+    {
+      "character": "nk",
+      "slot": 4,
+      "name": "Koopa (Sailor)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "EnmanuTM"
+    },
+    {
+      "character": "nk",
+      "slot": 5,
+      "name": "Sidestepper",
+      "source": "Character/Portrait/nk-5-css.tpl",
+      "image": "icons/nk-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "29c3253540c58e00961c08a3ac9037f109bcf0d2f75c7ffcb0f952a5c16cf0aa",
+      "pack_author_credit": "ClawZero224"
+    },
+    {
+      "character": "pc",
+      "slot": 1,
+      "name": "Peach (Ice)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Whipinsnapper"
+    },
+    {
+      "character": "pc",
+      "slot": 2,
+      "name": "Peach (Explorer)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "GVRIMZ"
+    },
+    {
+      "character": "pc",
+      "slot": 3,
+      "name": "Peach (Halloween)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "pc",
+      "slot": 4,
+      "name": "Peach (Touring)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Eydra"
+    },
+    {
+      "character": "pc",
+      "slot": 5,
+      "name": "Shantae",
+      "source": "Character/Portrait/pc-5-css.tpl",
+      "image": "icons/pc-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "77d8be6dae4ee6a271478f9b7c310aa96bec55d0d43bd97e986a07625921e0f5",
+      "pack_author_credit": "ALE XD"
+    },
+    {
+      "character": "rs",
+      "slot": 1,
+      "name": "Rosalina (Aurora)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Chiller7"
+    },
+    {
+      "character": "rs",
+      "slot": 2,
+      "name": "Rosalina (Touring)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Eydra"
+    },
+    {
+      "character": "rs",
+      "slot": 3,
+      "name": "Pauline",
+      "source": "Character/Portrait/rs-3-css.tpl",
+      "image": "icons/rs-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "21d0b259824b15d8ebd6098eb91da22f792edf6b285bba8e2ba42ce6ac208075",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "rs",
+      "slot": 4,
+      "name": "Rosalina (Crystal Blue)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Cazzyboy360"
+    },
+    {
+      "character": "rs",
+      "slot": 5,
+      "name": "Honey Queen",
+      "source": "Character/Portrait/rs-5-css.tpl",
+      "image": "icons/rs-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "ac3c67eedaeff989d0ea82f5f84fcd73cec2e53b617f6a54bf5b7196ec4d45ab",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "rs",
+      "slot": 6,
+      "name": "Rosalina (Pro Racer)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Lil' Vomit"
+    },
+    {
+      "character": "wl",
+      "slot": 1,
+      "name": "Waluigi (Athletic)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TheBeefBai"
+    },
+    {
+      "character": "wl",
+      "slot": 2,
+      "name": "Waluigi (Vampire)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "wl",
+      "slot": 3,
+      "name": "Wiggler",
+      "source": "Character/Portrait/wl-3-css.tpl",
+      "image": "icons/wl-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "c4e9abc6caeb3f6221560b936f707c6cc0c1f5fe6dbf63671834001668c1e15e",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "wl",
+      "slot": 4,
+      "name": "Waluigi (Mariachi)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TailsCraft"
+    },
+    {
+      "character": "wl",
+      "slot": 5,
+      "name": "Captain Falcon",
+      "source": "Character/Portrait/wl-5-css.tpl",
+      "image": "icons/wl-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0e24f59711fd3ddc69313ff33f63224062e73fe7e8a89ae726ab7020d08549d7",
+      "pack_author_credit": "Chiller7"
+    },
+    {
+      "character": "wr",
+      "slot": 1,
+      "name": "Wario (Cowboy)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "wr",
+      "slot": 2,
+      "name": "Wario (Hiker)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "wr",
+      "slot": 3,
+      "name": "King Bob-omb",
+      "source": "Character/Portrait/wr-3-css.tpl",
+      "image": "icons/wr-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "528d13015f574070f14511f9e498d3eb23ad2c8ba5a2bfc46d9295c1ef533d2b",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "wr",
+      "slot": 4,
+      "name": "Wario (Metal)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "TheBeefBai, ZPL"
+    },
+    {
+      "character": "wr",
+      "slot": 5,
+      "name": "Morton",
+      "source": "Character/Portrait/wr-5-css.tpl",
+      "image": "icons/wr-5.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1c85d89d2d8dbd453048d443e7ba05e3a452e2deca361f2cfeb3ef2dafce70bd",
+      "pack_author_credit": "UltraWario"
+    },
+    {
+      "character": "wr",
+      "slot": 6,
+      "name": "Snooza Koopa",
+      "source": "Character/Portrait/wr-6-css.tpl",
+      "image": "icons/wr-6.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "e1268df7522ce57fe2d328e8a1053d4eac7904f32e2866a452079ed5547374b4",
+      "pack_author_credit": "Cillow that Willow"
+    },
+    {
+      "character": "ys",
+      "slot": 1,
+      "name": "Yoshi (Black)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "LTC 91"
+    },
+    {
+      "character": "ys",
+      "slot": 2,
+      "name": "Yoshi (Kangaroo)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "ordartz"
+    },
+    {
+      "character": "ys",
+      "slot": 3,
+      "name": "Piranha Plant",
+      "source": "Character/Portrait/ys-3-css.tpl",
+      "image": "icons/ys-3.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "4676cda9a75ecd8618dad024d970294603446ead5d1b1ef545453987e64901e2",
+      "pack_author_credit": "UltraWario, Porko"
+    },
+    {
+      "character": "ys",
+      "slot": 4,
+      "name": "Yoshi (Light-Blue)",
+      "source": null,
+      "image": null,
+      "pack_author_credit": "Xeno"
+    }
+  ]
+}
